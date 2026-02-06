@@ -1,0 +1,16 @@
+[
+    {
+        "name": "Python Developer",
+        "alternate_url": "https://example.com/vacancy1",
+        "salary_from": 100000,
+        "salary_to": 150000,
+        "requirement": "Python, Django"
+    },
+    {
+        "name": "Data Scientist",
+        "alternate_url": "https://example.com/vacancy2",
+        "salary_from": 120000,
+        "salary_to": 180000,
+        "requirement": "Machine Learning, Python"
+    }
+]
